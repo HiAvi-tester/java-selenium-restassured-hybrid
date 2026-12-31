@@ -177,6 +177,6 @@ Before generating the report, the workflow pulls the previous report's `history/
 
 ## About me
 
-**Avinash Kumar Verma – Senior QA Automation Engineer, 9 years**
+**Avinash Kumar Verma – Senior Test Engineer, 9 years**
 
 - LinkedIn: [linkedin.com/in/iamavinashkumarverma](https://www.linkedin.com/in/iamavinashkumarverma)
